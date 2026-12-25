@@ -45,7 +45,7 @@
 - [ ] **Phase 1 — Python for Data & EDA**
   - [x] Python fundamentals review (`list`, `dict`, `loop`, `function`, `list comprehension`)
   - [x] Data manipulation with `NumPy` & `Pandas`
-  - [ ] Data visualization with `Matplotlib` & `Seaborn`
+  - [x] Data visualization with `Matplotlib` & `Seaborn`
   - [ ] **Project 1:** Data Cleaning & EDA on a real-world dataset *(Planned)*
 - [ ] **Phase 2 — SQL & Interactive Dashboard**
   - [ ] Core SQL (`SELECT`, `GROUP BY`, `JOIN`, `CTE`, `Window Functions`)
