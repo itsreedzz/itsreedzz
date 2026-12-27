@@ -59,7 +59,7 @@
 
 ### 🗺️ 2027 Data Analyst & Science Roadmap
 
-- [x] **Phase 1 — Python for Data & EDA**
+- [ ] **Phase 1 — Python for Data & EDA**
   - [x] Python fundamentals review (`list`, `dict`, `loop`, `function`, `list comprehension`)
   - [x] Data manipulation with `NumPy` & `Pandas`
   - [x] Data visualization with `Matplotlib` & `Seaborn`
