@@ -1,18 +1,18 @@
 <div align="center">
 
 # Hi there, I'm Redz 👋
-**Aspiring Data Analyst & Data Scientist | Math & Python Enthusiast**
+**Aspiring Data Analyst & Data Scientist | Full-Stack Web Builder | Math & Python Enthusiast**
 
-*Documenting my journey from Python fundamentals to real-world data analysis, SQL, and machine learning.*
+*Documenting my journey from Python fundamentals to real-world data analysis, SQL, machine learning, and production web apps.*
 
 </div>
 
 ---
 
 ### 🚀 About Me
-- 🎯 **Focus:** Data Cleaning, Exploratory Data Analysis (EDA), Visualization, and Machine Learning
-- 💡 **Current Stage:** Strengthening Python fundamentals and stepping into data libraries
-- 📈 **Goal:** Building a consistent, project-based Data Analyst / Science portfolio in 2027
+- 🎯 **Focus:** Data Cleaning, Exploratory Data Analysis (EDA), Visualization, and Full-Stack Web Apps
+- 💡 **Current Stage:** Building real-world data projects while shipping mobile-first web apps with Next.js & Supabase
+- 📈 **Goal:** Growing a consistent, project-based Data Analyst / Science portfolio in 2027
 - 📫 **Find me:** Building & learning right here on GitHub (`@itsreedzz`)
 
 ---
@@ -22,17 +22,23 @@
 **Currently Using**
 <p>
   <img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=FF3B3B" alt="Python"/>
-  <img src="https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=FF3B3B" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=FF3B3B" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs&logoColor=FF3B3B" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-111111?style=for-the-badge&logo=tailwindcss&logoColor=FF3B3B" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/Supabase-111111?style=for-the-badge&logo=supabase&logoColor=FF3B3B" alt="Supabase"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-111111?style=for-the-badge&logo=postgresql&logoColor=FF3B3B" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Vercel-111111?style=for-the-badge&logo=vercel&logoColor=FF3B3B" alt="Vercel"/>
   <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=FF3B3B" alt="Git"/>
   <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=FF3B3B" alt="GitHub"/>
 </p>
 
-**Currently Learning (Data Roadmap)**
+**Data Science Stack & Learning Roadmap**
 <p>
   <img src="https://img.shields.io/badge/NumPy-111111?style=for-the-badge&logo=numpy&logoColor=8B949E" alt="NumPy"/>
   <img src="https://img.shields.io/badge/Pandas-111111?style=for-the-badge&logo=pandas&logoColor=8B949E" alt="Pandas"/>
   <img src="https://img.shields.io/badge/Jupyter-111111?style=for-the-badge&logo=jupyter&logoColor=8B949E" alt="Jupyter"/>
   <img src="https://img.shields.io/badge/Matplotlib-111111?style=for-the-badge" alt="Matplotlib"/>
+  <img src="https://img.shields.io/badge/Seaborn-111111?style=for-the-badge" alt="Seaborn"/>
   <img src="https://img.shields.io/badge/SQL-111111?style=for-the-badge&logo=mysql&logoColor=8B949E" alt="SQL"/>
   <img src="https://img.shields.io/badge/Scikit--Learn-111111?style=for-the-badge&logo=scikitlearn&logoColor=8B949E" alt="Scikit-Learn"/>
   <img src="https://img.shields.io/badge/Streamlit-111111?style=for-the-badge&logo=streamlit&logoColor=8B949E" alt="Streamlit"/>
@@ -40,13 +46,24 @@
 
 ---
 
+### 🔥 Featured Projects
+- **[umkm-kuliner](https://github.com/itsreedzz/umkm-kuliner)** ([Live Demo](https://umkm-kuliner-itsreedzz.vercel.app)) — Mobile-first PWA for culinary UMKM ordering with real-time admin dashboard, QRIS payments, GPS tracking, and automated Excel daily reports (`Next.js`, `TypeScript`, `Tailwind CSS`, `Supabase`)
+- **[jakarta-air-quality-eda](https://github.com/itsreedzz/jakarta-air-quality-eda)** — Exploratory Data Analysis project on Jakarta air quality data
+- **[data-science-journey](https://github.com/itsreedzz/data-science-journey)** — Learning notes & exercises for Python, NumPy, Pandas, and data visualization
+
+### 📌 Earlier Projects
+- **[RedzAI](https://github.com/itsreedzz/RedzAI)** — Chatbot web app powered by Gemini API
+- **[Group-Randomizer](https://github.com/itsreedzz/Group-Randomizer)** — Simple classroom group randomizer tool
+
+---
+
 ### 🗺️ 2027 Data Analyst & Science Roadmap
 
-- [ ] **Phase 1 — Python for Data & EDA**
+- [x] **Phase 1 — Python for Data & EDA**
   - [x] Python fundamentals review (`list`, `dict`, `loop`, `function`, `list comprehension`)
   - [x] Data manipulation with `NumPy` & `Pandas`
   - [x] Data visualization with `Matplotlib` & `Seaborn`
-  - [ ] **Project 1:** Data Cleaning & EDA on a real-world dataset *(Planned)*
+  - [ ] **Project 1:** Data Cleaning & EDA — [jakarta-air-quality-eda](https://github.com/itsreedzz/jakarta-air-quality-eda)
 - [ ] **Phase 2 — SQL & Interactive Dashboard**
   - [ ] Core SQL (`SELECT`, `GROUP BY`, `JOIN`, `CTE`, `Window Functions`)
   - [ ] Interactive dashboard using Looker Studio / Tableau Public / Streamlit
@@ -57,12 +74,6 @@
   - [ ] **Project 3:** Predictive Model (Churn / Price / Sentiment) *(Planned)*
 - [ ] **Phase 4 — End-to-End Portfolio App**
   - [ ] **Project 4:** Deployed Data Science web app with `Streamlit` or `FastAPI` *(Planned)*
-
----
-
-### 📌 Early Projects
-- [RedzAI](https://github.com/itsreedzz/RedzAI) — Chatbot web app powered by Gemini API
-- [Group-Randomizer](https://github.com/itsreedzz/Group-Randomizer) — Simple classroom group randomizer tool
 
 ---
 
