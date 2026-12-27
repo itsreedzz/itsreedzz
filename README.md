@@ -80,9 +80,11 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=itsreedzz&show_icons=true&bg_color=0d1117&title_color=ff3b3b&icon_color=ff3b3b&text_color=e6edf3&border_color=30363d" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsreedzz&layout=compact&bg_color=0d1117&title_color=ff3b3b&text_color=e6edf3&border_color=30363d" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats-rosy-seven-o7rgze6z4m.vercel.app/api?username=itsreedzz&show_icons=true&cache_seconds=86400&bg_color=0d1117&title_color=ff3b3b&icon_color=ff3b3b&text_color=e6edf3&border_color=30363d" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats-rosy-seven-o7rgze6z4m.vercel.app/api/top-langs/?username=itsreedzz&layout=compact&cache_seconds=86400&bg_color=0d1117&title_color=ff3b3b&text_color=e6edf3&border_color=30363d" alt="Top Languages" />
 </div>
+
+<br/>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=itsreedzz&background=0D1117&border=30363D&stroke=30363D&ring=FF3B3B&fire=FF3B3B&currStreakLabel=FF3B3B&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=E6EDF3&dates=8B949E" alt="GitHub Streak" />
