@@ -69,7 +69,7 @@
   - [x] Ship mobile-first PWA & admin workflows in `umkm-kuliner`
   - [x] Migrate `RedzAI` to Next.js + TypeScript with hardened serverless API
   - [x] Add SSE streaming responses & stop button in `RedzAI`
-  - [ ] Finish PWA polish (`manifest`, installable icons, offline fallback) in `RedzAI` & verify `umkm-kuliner`
+  - [x] Finish PWA polish (`manifest`, installable icons, offline fallback) in `RedzAI` & verify `umkm-kuliner`
   - [ ] Add basic observability (structured logs, error tracking, & analytics) across web apps
 - [x] **Phase 1 — Python for Data & EDA**
   - [x] Python fundamentals review (`list`, `dict`, `loop`, `function`, `list comprehension`)
