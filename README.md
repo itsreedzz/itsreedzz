@@ -75,7 +75,7 @@
   - [x] Data visualization with `Matplotlib` & `Seaborn`
   - [x] **Project 1:** Data Cleaning & EDA — [jakarta-air-quality-eda](https://github.com/itsreedzz/jakarta-air-quality-eda)
 - [ ] **Phase 2 — SQL & Interactive Dashboard**
-  - [ ] Core SQL (`SELECT`, `GROUP BY`, `JOIN`, `CTE`, `Window Functions`)
+  - [x] Core SQL (`SELECT`, `GROUP BY`, `JOIN`, `CTE`, `Window Functions`)
   - [ ] Interactive dashboard using Looker Studio / Tableau Public / Streamlit
   - [ ] **Project 2:** SQL Business Case Analysis + Dashboard *(Planned)*
 - [ ] **Phase 3 — Statistics & Classical Machine Learning**
