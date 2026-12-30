@@ -57,6 +57,7 @@
 #### Data & Analytics
 - **[jakarta-air-quality-eda](https://github.com/itsreedzz/jakarta-air-quality-eda)** — 15-year (2010–2024) exploratory data analysis of DKI Jakarta's daily ISPU dataset, covering data cleaning, pollutant shifts (`O₃`/`PM₁₀` → `PM₂.₅`), and station-level charts
 - **[data-science-journey](https://github.com/itsreedzz/data-science-journey)** — Structured notes, exercises, and workflows for Python, NumPy, Pandas, and data visualization
+- **[ecommerce-sql-dashboard](https://github.com/itsreedzz/ecommerce-sql-dashboard)** ([Live Demo](https://ecommerce-sql-dashboard-redz.streamlit.app)) — End-to-end Olist Brazilian E-Commerce analytics pipeline with compact SQLite modeling, fan-out-safe CTE/Window-Function SQL (`RFM`, cohort retention, delivery SLA), and an interactive 4-tab Streamlit + Plotly dashboard
 
 ### 📌 Earlier Projects
 - **[Group-Randomizer](https://github.com/itsreedzz/Group-Randomizer)** — Simple classroom group randomizer tool
@@ -76,10 +77,10 @@
   - [x] Data manipulation with `NumPy` & `Pandas`
   - [x] Data visualization with `Matplotlib` & `Seaborn`
   - [x] **Project 1:** Data Cleaning & EDA — [jakarta-air-quality-eda](https://github.com/itsreedzz/jakarta-air-quality-eda)
-- [ ] **Phase 2 — SQL & Interactive Dashboard**
+- [x] **Phase 2 — SQL & Interactive Dashboard**
   - [x] Core SQL (`SELECT`, `GROUP BY`, `JOIN`, `CTE`, `Window Functions`)
-  - [ ] Interactive dashboard using Looker Studio / Tableau Public / Streamlit
-  - [ ] **Project 2:** SQL Business Case Analysis + Dashboard *(Planned)*
+  - [x] Interactive dashboard using Looker Studio / Tableau Public / Streamlit
+  - [x] **Project 2:** SQL Business Case Analysis + Dashboard *(Planned)*
 - [ ] **Phase 3 — Statistics & Classical Machine Learning**
   - [ ] Descriptive & inferential statistics fundamentals
   - [ ] Regression & classification modeling with `Scikit-Learn`
