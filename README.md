@@ -55,7 +55,7 @@
 ### 🔥 Featured Projects
 
 #### Full-Stack Web Apps
-- **[umkm-kuliner](https://github.com/itsreedzz/umkm-kuliner)** ([Live Demo](https://umkm-kuliner-itsreedzz.vercel.app)) — Mobile-first PWA for culinary UMKM ordering with a real-time admin dashboard, QRIS payments, GPS tracking, and automated Excel daily reports (`Next.js`, `TypeScript`, `Tailwind CSS`, `Supabase`)
+- **[umkm-kuliner](https://github.com/itsreedzz/umkm-kuliner)** ([Live Demo](https://warmak-redz.vercel.app/)) — Mobile-first PWA for culinary UMKM ordering with a real-time admin dashboard, QRIS payments, GPS tracking, and automated Excel daily reports (`Next.js`, `TypeScript`, `Tailwind CSS`, `Supabase`)
 - **[RedzAI](https://github.com/itsreedzz/RedzAI)** ([Live Demo](https://redzai.vercel.app)) — Full-stack multimodal AI chatbot built with Next.js App Router & TypeScript featuring SSE streaming, PWA support, serverless `/api/chat` token verification, Firebase Auth & Firestore sync, image analysis, and KaTeX math rendering
 
 #### Data, ML & Analytics
