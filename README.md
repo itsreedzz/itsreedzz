@@ -81,12 +81,12 @@
   - [x] Core SQL (`SELECT`, `GROUP BY`, `JOIN`, `CTE`, `Window Functions`)
   - [x] Interactive dashboard using Looker Studio / Tableau Public / Streamlit
   - [x] **Project 2:** SQL Business Case Analysis + Dashboard *(Planned)*
-- [ ] **Phase 3 — Statistics & Classical Machine Learning**
-  - [ ] Descriptive & inferential statistics fundamentals
-  - [ ] Regression & classification modeling with `Scikit-Learn`
-  - [ ] **Project 3:** Predictive Model (Churn / Price / Sentiment) *(Planned)*
+- [x] **Phase 3 — Statistics & Classical Machine Learning**
+  - [x] Descriptive & inferential statistics fundamentals
+  - [x] Regression & classification modeling with `Scikit-Learn`
+  - [x] **Project 3:** Predictive Model — [customer-churn-prediction](https://github.com/itsreedzz/customer-churn-prediction) *(Holdout PR-AUC `0.6648`, ROC-AUC `0.8467`, +12.1% simulated net retention profit)*
 - [ ] **Phase 4 — End-to-End Portfolio App**
-  - [ ] **Project 4:** Deployed Data Science web app with `Streamlit` or `FastAPI` *(Planned)*
+  - [ ] **Project 4:** Deployed Data Science web app with `Streamlit` or `FastAPI` *(Next)*
 
 ---
 
